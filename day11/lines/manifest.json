@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 11,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "fr-c2-day11-s01",
+   "fr": "Nul n'est censé ignorer la loi.",
+   "ar": "محدش يُفترض إنه يجهل القانون",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "fr-c2-day11-s02",
+   "fr": "La présomption d'innocence est un principe fondamental.",
+   "ar": "قرينة البراءة مبدأ أساسي",
+   "bytes": 29568
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "fr-c2-day11-s03",
+   "fr": "Le tribunal a rendu son verdict à l'issue de longs débats.",
+   "ar": "المحكمة أصدرت حكمها بعد نقاشات طويلة",
+   "bytes": 28992
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "fr-c2-day11-s04",
+   "fr": "L'accusé a interjeté appel de la décision.",
+   "ar": "المتهم استأنف القرار",
+   "bytes": 25728
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "fr-c2-day11-s05",
+   "fr": "La jurisprudence tend à évoluer sur ce point.",
+   "ar": "الاجتهاد القضائي بيتجه للتطور في النقطة دي",
+   "bytes": 27072
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "fr-c2-day11-s06",
+   "fr": "Le législateur a comblé un vide juridique.",
+   "ar": "المشرع سد فراغ قانوني",
+   "bytes": 27648
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "fr-c2-day11-s07",
+   "fr": "Ces faits tombent sous le coup de la loi.",
+   "ar": "الوقائع دي بتقع تحت طائلة القانون",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "fr-c2-day11-s08",
+   "fr": "Le magistrat a prononcé un non-lieu.",
+   "ar": "القاضي أصدر قرار بألا وجه لإقامة الدعوى",
+   "bytes": 28032
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "fr-c2-day11-s09",
+   "fr": "L'indépendance de la justice est garante de la démocratie.",
+   "ar": "استقلال القضاء ضامن للديمقراطية",
+   "bytes": 32448
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "fr-c2-day11-s10",
+   "fr": "Force doit rester à la loi.",
+   "ar": "القوة لازم تبقى للقانون",
+   "bytes": 16512
+  },
+  {
+   "line": 11,
+   "file": "day11-line011.mp3",
+   "sentence_id": "fr-c2-day11-s11",
+   "fr": "Nul n'est censé ignorer la loi.",
+   "ar": "مفيش حد معذور بجهله بالقانون",
+   "bytes": 20544
+  },
+  {
+   "line": 12,
+   "file": "day11-line012.mp3",
+   "sentence_id": "fr-c2-day11-s12",
+   "fr": "Le juge apprécie souverainement les éléments de preuve.",
+   "ar": "القاضي بيقدر الأدلة بسلطته",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day11-line013.mp3",
+   "sentence_id": "fr-c2-day11-s13",
+   "fr": "La présomption d'innocence demeure un principe intangible.",
+   "ar": "قرينة البراءة مبدأ ثابت",
+   "bytes": 32832
+  },
+  {
+   "line": 14,
+   "file": "day11-line014.mp3",
+   "sentence_id": "fr-c2-day11-s14",
+   "fr": "Le pourvoi a été rejeté faute de moyens sérieux.",
+   "ar": "الطعن اترفض لعدم وجود أسباب جدية",
+   "bytes": 27072
+  },
+  {
+   "line": 15,
+   "file": "day11-line015.mp3",
+   "sentence_id": "fr-c2-day11-s15",
+   "fr": "La justice doit être rendue, mais aussi paraître l'être.",
+   "ar": "العدالة لازم تتحقق وكمان لازم تبان متحققة",
+   "bytes": 29184
+  }
+ ]
+}

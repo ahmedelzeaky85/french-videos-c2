@@ -1,0 +1,200 @@
+{
+ "level": "c2",
+ "day": 12,
+ "count": 24,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "fr-c2-day12-s01",
+   "fr": "Omar, que penses-tu de cette exposition ?",
+   "ar": "عمر، رأيك إيه في المعرض ده؟",
+   "bytes": 25152
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "fr-c2-day12-s02",
+   "fr": "Elle déroute autant qu'elle fascine.",
+   "ar": "بيحير قد ما بيبهر",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "fr-c2-day12-s03",
+   "fr": "La mise en scène est d'une rigueur implacable.",
+   "ar": "الإخراج صارم بلا هوادة",
+   "bytes": 24768
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "fr-c2-day12-s04",
+   "fr": "Certains tableaux ne laissent personne indifférent.",
+   "ar": "بعض اللوحات مابتسيبش حد غير مهتم",
+   "bytes": 24192
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "fr-c2-day12-s05",
+   "fr": "Celui du fond, par exemple, m'a bouleversée.",
+   "ar": "اللي في الآخر مثلاً أثرت فيا",
+   "bytes": 25344
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "fr-c2-day12-s06",
+   "fr": "La toile se distingue par la vivacité de ses couleurs.",
+   "ar": "اللوحة بتتميز بحيوية ألوانها",
+   "bytes": 28032
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "fr-c2-day12-s07",
+   "fr": "Je lui trouve pourtant un propos qui peine à convaincre.",
+   "ar": "شايف إن فكرتها بتتعثر في الإقناع",
+   "bytes": 29184
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "fr-c2-day12-s08",
+   "fr": "Tu es difficile, Omar.",
+   "ar": "إنت صعب الإرضاء يا عمر",
+   "bytes": 16512
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "fr-c2-day12-s09",
+   "fr": "Je cherche simplement le sens derrière la beauté.",
+   "ar": "بدور على المعنى ورا الجمال",
+   "bytes": 24768
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "fr-c2-day12-s10",
+   "fr": "La beauté n'a-t-elle pas sa raison d'être ?",
+   "ar": "الجمال مش له مبرره؟",
+   "bytes": 23808
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "fr-c2-day12-s11",
+   "fr": "Il y a dans cette œuvre une beauté qui défie les mots.",
+   "ar": "في العمل ده جمال يعجز عنه الكلام",
+   "bytes": 27072
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "fr-c2-day12-s12",
+   "fr": "Soit. Mais l'art est aussi un miroir tendu à la société.",
+   "ar": "حسناً. لكن الفن كمان مرآة للمجتمع",
+   "bytes": 34752
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "fr-c2-day12-s13",
+   "fr": "Et il doit déranger, parfois.",
+   "ar": "ولازم يزعج أحياناً",
+   "bytes": 18624
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "fr-c2-day12-s14",
+   "fr": "Sur ce point, nous sommes d'accord.",
+   "ar": "في النقطة دي متفقين",
+   "bytes": 18432
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "fr-c2-day12-s15",
+   "fr": "Les critiques ont crié au génie.",
+   "ar": "النقاد وصفوه بالعبقري",
+   "bytes": 17664
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "fr-c2-day12-s16",
+   "fr": "Les critiques crient vite au génie.",
+   "ar": "النقاد بيصيحوا بالعبقرية بسرعة",
+   "bytes": 19584
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "fr-c2-day12-s17",
+   "fr": "Rira bien qui rira le dernier.",
+   "ar": "اللي بيضحك أخيراً بيضحك كتير",
+   "bytes": 23232
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "fr-c2-day12-s18",
+   "fr": "Dans cinquante ans, on verra qui avait raison.",
+   "ar": "بعد خمسين سنة هنشوف مين كان صح",
+   "bytes": 22464
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "fr-c2-day12-s19",
+   "fr": "L'histoire jugera.",
+   "ar": "التاريخ هيحكم",
+   "bytes": 13248
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "fr-c2-day12-s20",
+   "fr": "En attendant, profitons de la visite.",
+   "ar": "في الوقت ده، نستمتع بالزيارة",
+   "bytes": 21888
+  },
+  {
+   "line": 21,
+   "file": "day12-line021.mp3",
+   "sentence_id": "fr-c2-day12-s21",
+   "fr": "Allons voir la salle des sculptures.",
+   "ar": "يلا نشوف قاعة النحت",
+   "bytes": 18624
+  },
+  {
+   "line": 22,
+   "file": "day12-line022.mp3",
+   "sentence_id": "fr-c2-day12-s22",
+   "fr": "Volontiers. La sculpture épouse les formes du paysage.",
+   "ar": "بكل سرور. النحت بيتماشى مع أشكال المنظر",
+   "bytes": 39168
+  },
+  {
+   "line": 23,
+   "file": "day12-line023.mp3",
+   "sentence_id": "fr-c2-day12-s23",
+   "fr": "Tu cites le guide, je crois.",
+   "ar": "بتقتبس من الدليل على ما أظن",
+   "bytes": 15168
+  },
+  {
+   "line": 24,
+   "file": "day12-line024.mp3",
+   "sentence_id": "fr-c2-day12-s24",
+   "fr": "Pris sur le fait !",
+   "ar": "اتمسكت متلبس!",
+   "bytes": 12672
+  }
+ ]
+}
