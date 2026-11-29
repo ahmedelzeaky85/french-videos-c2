@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "fr-c2-day09-s01",
+   "fr": "Je ne sais quoi me retient et me trouble.",
+   "ar": "مش عارف إيه اللي بيمنعني وبيحيرني",
+   "bytes": 21504
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "fr-c2-day09-s02",
+   "fr": "Le cœur a ses raisons que la raison ne connaît point.",
+   "ar": "للقلب أسبابه اللي العقل مابيعرفهاش",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "fr-c2-day09-s03",
+   "fr": "Ô temps, suspends ton vol !",
+   "ar": "أيها الزمن، أوقف طيرانك!",
+   "bytes": 28608
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "fr-c2-day09-s04",
+   "fr": "Un souffle passa dans le silence de la nuit.",
+   "ar": "نسمة مرت في سكون الليل",
+   "bytes": 26304
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "fr-c2-day09-s05",
+   "fr": "Il errait, solitaire, parmi les ombres du passé.",
+   "ar": "كان بيتجول وحيد وسط ظلال الماضي",
+   "bytes": 33408
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "fr-c2-day09-s06",
+   "fr": "La plume est plus forte que l'épée.",
+   "ar": "القلم أقوى من السيف",
+   "bytes": 20352
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "fr-c2-day09-s07",
+   "fr": "Heureux qui, comme Ulysse, a fait un beau voyage.",
+   "ar": "سعيد اللي زي أوليس عمل رحلة جميلة",
+   "bytes": 29568
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "fr-c2-day09-s08",
+   "fr": "L'enfer, c'est les autres.",
+   "ar": "الجحيم هو الآخرين",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "fr-c2-day09-s09",
+   "fr": "Rien ne se perd, rien ne se crée, tout se transforme.",
+   "ar": "مفيش حاجة بتضيع ولا بتتخلق، كل شيء بيتحول",
+   "bytes": 37632
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "fr-c2-day09-s10",
+   "fr": "Le silence éternel de ces espaces infinis m'effraie.",
+   "ar": "سكون الفضاءات اللانهائية دي بيخوفني",
+   "bytes": 30528
+  }
+ ]
+}

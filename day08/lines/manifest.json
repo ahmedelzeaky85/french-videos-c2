@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "fr-c2-day08-s01",
+   "fr": "Qui sème le vent récolte la tempête.",
+   "ar": "اللي بيزرع الريح بيحصد العاصفة",
+   "bytes": 21504
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "fr-c2-day08-s02",
+   "fr": "L'habit ne fait pas le moine.",
+   "ar": "الثوب مابيعملش الراهب",
+   "bytes": 15168
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "fr-c2-day08-s03",
+   "fr": "À bon entendeur, salut.",
+   "ar": "اللبيب بالإشارة يفهم",
+   "bytes": 18432
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "fr-c2-day08-s04",
+   "fr": "Petit à petit, l'oiseau fait son nid.",
+   "ar": "شوية شوية العصفور بيبني عشه",
+   "bytes": 20544
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "fr-c2-day08-s05",
+   "fr": "Mieux vaut tard que jamais.",
+   "ar": "أحسن متأخر من إنه ماييجيش",
+   "bytes": 15168
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "fr-c2-day08-s06",
+   "fr": "Les paroles s'envolent, les écrits restent.",
+   "ar": "الكلام بيطير والمكتوب بيفضل",
+   "bytes": 24768
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "fr-c2-day08-s07",
+   "fr": "Rira bien qui rira le dernier.",
+   "ar": "اللي بيضحك أخيراً بيضحك كتير",
+   "bytes": 19584
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "fr-c2-day08-s08",
+   "fr": "Chassez le naturel, il revient au galop.",
+   "ar": "اطرد الطبع يرجع بسرعة",
+   "bytes": 21312
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "fr-c2-day08-s09",
+   "fr": "Tel père, tel fils.",
+   "ar": "زي الأب زي الابن",
+   "bytes": 15552
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "fr-c2-day08-s10",
+   "fr": "On n'apprend pas à un vieux singe à faire la grimace.",
+   "ar": "ماتعلمش القرد الخبير الشقاوة",
+   "bytes": 24768
+  }
+ ]
+}
