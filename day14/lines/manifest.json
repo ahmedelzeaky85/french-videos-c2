@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 14,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "fr-c2-day14-s01",
+   "fr": "La souveraineté du peuple fonde la légitimité du pouvoir.",
+   "ar": "سيادة الشعب أساس شرعية السلطة",
+   "bytes": 33792
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "fr-c2-day14-s02",
+   "fr": "Le contrat social repose sur le consentement.",
+   "ar": "العقد الاجتماعي قايم على الرضا",
+   "bytes": 23424
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "fr-c2-day14-s03",
+   "fr": "La séparation des pouvoirs prévient l'arbitraire.",
+   "ar": "الفصل بين السلطات بيمنع التعسف",
+   "bytes": 25152
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "fr-c2-day14-s04",
+   "fr": "L'État de droit protège les libertés individuelles.",
+   "ar": "دولة القانون بتحمي الحريات الفردية",
+   "bytes": 25344
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "fr-c2-day14-s05",
+   "fr": "Le populisme prospère sur le ressentiment.",
+   "ar": "الشعبوية بتزدهر على الاستياء",
+   "bytes": 25728
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "fr-c2-day14-s06",
+   "fr": "La démocratie est un idéal toujours inachevé.",
+   "ar": "الديمقراطية مثال أعلى لسه ما اكتملش",
+   "bytes": 25728
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "fr-c2-day14-s07",
+   "fr": "Le pouvoir corrompt, et le pouvoir absolu corrompt absolument.",
+   "ar": "السلطة بتفسد والسلطة المطلقة بتفسد تماماً",
+   "bytes": 40128
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "fr-c2-day14-s08",
+   "fr": "La laïcité garantit la neutralité de l'État.",
+   "ar": "العلمانية بتضمن حياد الدولة",
+   "bytes": 26304
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "fr-c2-day14-s09",
+   "fr": "Les contre-pouvoirs sont indispensables.",
+   "ar": "السلطات المضادة ضرورية",
+   "bytes": 23808
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "fr-c2-day14-s10",
+   "fr": "Nul ne détient le monopole de la vérité.",
+   "ar": "مفيش حد يمتلك احتكار الحقيقة",
+   "bytes": 24768
+  },
+  {
+   "line": 11,
+   "file": "day14-line011.mp3",
+   "sentence_id": "fr-c2-day14-s11",
+   "fr": "La démocratie repose sur le débat contradictoire.",
+   "ar": "الديمقراطية قايمة على النقاش المتعارض",
+   "bytes": 27072
+  },
+  {
+   "line": 12,
+   "file": "day14-line012.mp3",
+   "sentence_id": "fr-c2-day14-s12",
+   "fr": "Le pouvoir sans contre-pouvoir glisse vers l'arbitraire.",
+   "ar": "السلطة من غير سلطة مضادة بتنزلق للتعسف",
+   "bytes": 32064
+  },
+  {
+   "line": 13,
+   "file": "day14-line013.mp3",
+   "sentence_id": "fr-c2-day14-s13",
+   "fr": "Le souverain est, en théorie, le peuple lui-même.",
+   "ar": "صاحب السيادة نظريا هو الشعب نفسه",
+   "bytes": 29184
+  },
+  {
+   "line": 14,
+   "file": "day14-line014.mp3",
+   "sentence_id": "fr-c2-day14-s14",
+   "fr": "Les réformes se heurtent souvent à l'inertie des institutions.",
+   "ar": "الإصلاحات غالبا بتصطدم بجمود المؤسسات",
+   "bytes": 28608
+  },
+  {
+   "line": 15,
+   "file": "day14-line015.mp3",
+   "sentence_id": "fr-c2-day14-s15",
+   "fr": "La citoyenneté ne se réduit pas au droit de vote.",
+   "ar": "المواطنة مش بس حق التصويت",
+   "bytes": 26688
+  }
+ ]
+}
