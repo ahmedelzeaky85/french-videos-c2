@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 28,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "fr-c2-day28-s01",
+   "fr": "Que reste-t-il de nous quand nous disparaissons ?",
+   "ar": "إيه اللي بيفضل مننا لما نختفي؟",
+   "bytes": 23424
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "fr-c2-day28-s02",
+   "fr": "La mort donne son prix à la vie.",
+   "ar": "الموت بيدي الحياة تمنها",
+   "bytes": 19968
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "fr-c2-day28-s03",
+   "fr": "Vivre, c'est apprendre à perdre.",
+   "ar": "الحياة هي إنك تتعلم تخسر",
+   "bytes": 22848
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "fr-c2-day28-s04",
+   "fr": "Chaque instant est précieux, car il ne reviendra pas.",
+   "ar": "كل لحظة غالية لأنها مش هترجع",
+   "bytes": 26688
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "fr-c2-day28-s05",
+   "fr": "Le sens de l'existence reste un mystère.",
+   "ar": "معنى الوجود لسه سر",
+   "bytes": 24192
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "fr-c2-day28-s06",
+   "fr": "Il faut cultiver son jardin.",
+   "ar": "لازم نزرع حديقتنا",
+   "bytes": 18048
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "fr-c2-day28-s07",
+   "fr": "Le bonheur est dans le présent.",
+   "ar": "السعادة في الحاضر",
+   "bytes": 19008
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "fr-c2-day28-s08",
+   "fr": "L'espoir est ce qui nous fait avancer malgré tout.",
+   "ar": "الأمل هو اللي بيخلينا نكمل رغم كل حاجة",
+   "bytes": 26112
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "fr-c2-day28-s09",
+   "fr": "Nous ne sommes que de passage sur cette terre.",
+   "ar": "احنا عابرين في الأرض دي",
+   "bytes": 22272
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "fr-c2-day28-s10",
+   "fr": "Aimer, c'est donner sans compter.",
+   "ar": "الحب هو العطاء من غير حساب",
+   "bytes": 21312
+  },
+  {
+   "line": 11,
+   "file": "day28-line011.mp3",
+   "sentence_id": "fr-c2-day28-s11",
+   "fr": "Que restera-t-il de nous quand nous ne serons plus là ?",
+   "ar": "إيه اللي هيفضل مننا لما منبقاش موجودين؟",
+   "bytes": 25344
+  },
+  {
+   "line": 12,
+   "file": "day28-line012.mp3",
+   "sentence_id": "fr-c2-day28-s12",
+   "fr": "Le temps n'efface pas tout, il transforme.",
+   "ar": "الوقت مش بيمحي كل حاجة هو بيحول",
+   "bytes": 25728
+  },
+  {
+   "line": 13,
+   "file": "day28-line013.mp3",
+   "sentence_id": "fr-c2-day28-s13",
+   "fr": "La mort donne son prix à chaque instant vécu.",
+   "ar": "الموت بيدي لكل لحظة عشناها قيمتها",
+   "bytes": 27072
+  },
+  {
+   "line": 14,
+   "file": "day28-line014.mp3",
+   "sentence_id": "fr-c2-day28-s14",
+   "fr": "Nous savons beaucoup et comprenons si peu.",
+   "ar": "إحنا نعرف كتير وبنفهم قليل",
+   "bytes": 21888
+  },
+  {
+   "line": 15,
+   "file": "day28-line015.mp3",
+   "sentence_id": "fr-c2-day28-s15",
+   "fr": "Poser les bonnes questions vaut mieux que fournir de fausses réponses.",
+   "ar": "طرح الأسئلة الصح أحسن من إعطاء إجابات غلط",
+   "bytes": 28224
+  }
+ ]
+}
