@@ -1,0 +1,192 @@
+{
+ "level": "c2",
+ "day": 18,
+ "count": 23,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "fr-c2-day18-s01",
+   "fr": "Omar, as-tu suivi les négociations ?",
+   "ar": "عمر، تابعت المفاوضات؟",
+   "bytes": 22848
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "fr-c2-day18-s02",
+   "fr": "Oui. Elles se poursuivent dans un climat constructif.",
+   "ar": "أيوه. مستمرة في أجواء بناءة",
+   "bytes": 28032
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "fr-c2-day18-s03",
+   "fr": "Le dialogue reste la seule issue possible.",
+   "ar": "الحوار هو المخرج الوحيد",
+   "bytes": 23232
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "fr-c2-day18-s04",
+   "fr": "Chacun doit y mettre du sien.",
+   "ar": "كل واحد لازم يقدم تنازل",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "fr-c2-day18-s05",
+   "fr": "Les deux délégations se sont dit prêtes à des concessions.",
+   "ar": "الوفدين قالوا إنهم مستعدين لتنازلات",
+   "bytes": 25344
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "fr-c2-day18-s06",
+   "fr": "Prêtes, peut-être, mais pas toutes.",
+   "ar": "مستعدين يمكن لكن مش كلهم",
+   "bytes": 19968
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "fr-c2-day18-s07",
+   "fr": "Il serait souhaitable que les parties reprennent le dialogue.",
+   "ar": "من المستحسن إن الأطراف تستأنف الحوار",
+   "bytes": 30144
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "fr-c2-day18-s08",
+   "fr": "Cet accord, fruit d'âpres négociations, demeure fragile.",
+   "ar": "الاتفاق ده ثمرة مفاوضات شاقة وفضل هش",
+   "bytes": 36672
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "fr-c2-day18-s09",
+   "fr": "Ce qui inquiète, c'est le manque de confiance.",
+   "ar": "اللي بيقلق هو قلة الثقة",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "fr-c2-day18-s10",
+   "fr": "La confiance se construit pas à pas.",
+   "ar": "الثقة بتتبني خطوة خطوة",
+   "bytes": 22464
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "fr-c2-day18-s11",
+   "fr": "Encore faut-il qu'on lui en laisse le temps.",
+   "ar": "بشرط إننا نديها الوقت",
+   "bytes": 19584
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "fr-c2-day18-s12",
+   "fr": "La communauté internationale ne saurait rester inerte.",
+   "ar": "المجتمع الدولي مايقدرش يفضل ساكت",
+   "bytes": 28608
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "fr-c2-day18-s13",
+   "fr": "Mais son rôle doit se limiter à faciliter.",
+   "ar": "لكن دوره لازم يقتصر على التسهيل",
+   "bytes": 23424
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "fr-c2-day18-s14",
+   "fr": "Nous prenons acte de cette position.",
+   "ar": "بنسجل الموقف ده",
+   "bytes": 18624
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "fr-c2-day18-s15",
+   "fr": "Voilà un langage bien diplomatique !",
+   "ar": "ده كلام دبلوماسي!",
+   "bytes": 19968
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "fr-c2-day18-s16",
+   "fr": "Je m'entraîne, on ne sait jamais.",
+   "ar": "بتدرب، ماحدش عارف",
+   "bytes": 17472
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "fr-c2-day18-s17",
+   "fr": "Tu feras un excellent négociateur.",
+   "ar": "هتبقى مفاوض ممتاز",
+   "bytes": 20928
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "fr-c2-day18-s18",
+   "fr": "Le chemin est long, mais il vaut la peine.",
+   "ar": "الطريق طويل لكن يستاهل",
+   "bytes": 23424
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "fr-c2-day18-s19",
+   "fr": "Rira bien qui rira le dernier.",
+   "ar": "اللي بيضحك أخيراً بيضحك كتير",
+   "bytes": 18048
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "fr-c2-day18-s20",
+   "fr": "Tu changes de proverbe à chaque phrase.",
+   "ar": "بتغير المثل في كل جملة",
+   "bytes": 18432
+  },
+  {
+   "line": 21,
+   "file": "day18-line021.mp3",
+   "sentence_id": "fr-c2-day18-s21",
+   "fr": "C'est que la langue est une mine inépuisable.",
+   "ar": "اللغة منجم ما بيخلصش",
+   "bytes": 25152
+  },
+  {
+   "line": 22,
+   "file": "day18-line022.mp3",
+   "sentence_id": "fr-c2-day18-s22",
+   "fr": "Je n'ai pas dit le contraire.",
+   "ar": "ما قلتش العكس",
+   "bytes": 15744
+  },
+  {
+   "line": 23,
+   "file": "day18-line023.mp3",
+   "sentence_id": "fr-c2-day18-s23",
+   "fr": "À la prochaine, cher ami.",
+   "ar": "للمرة الجاية يا صديقي",
+   "bytes": 14592
+  }
+ ]
+}
