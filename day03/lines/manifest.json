@@ -1,7 +1,7 @@
 {
  "level": "c2",
  "day": 3,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "La démonstration manque de rigueur.",
    "ar": "البرهان ناقصه دقة",
    "bytes": 21312
+  },
+  {
+   "line": 11,
+   "file": "day03-line011.mp3",
+   "sentence_id": "fr-c2-day03-s11",
+   "fr": "L'argument tient la route, mais ses prémisses restent contestables.",
+   "ar": "الحجة منطقية لكن مقدماتها لسه محل جدل",
+   "bytes": 30912
+  },
+  {
+   "line": 12,
+   "file": "day03-line012.mp3",
+   "sentence_id": "fr-c2-day03-s12",
+   "fr": "Le raisonnement pèche par excès de généralisation.",
+   "ar": "التفكير بيغلط بسبب التعميم الزايد",
+   "bytes": 27264
+  },
+  {
+   "line": 13,
+   "file": "day03-line013.mp3",
+   "sentence_id": "fr-c2-day03-s13",
+   "fr": "Il convient de distinguer le fait de son interprétation.",
+   "ar": "لازم نفرق بين الواقعة وتفسيرها",
+   "bytes": 28608
+  },
+  {
+   "line": 14,
+   "file": "day03-line014.mp3",
+   "sentence_id": "fr-c2-day03-s14",
+   "fr": "L'auteur esquive la question plutôt qu'il n'y répond.",
+   "ar": "الكاتب بيتجنب السؤال بدل ما يجاوب عليه",
+   "bytes": 24192
+  },
+  {
+   "line": 15,
+   "file": "day03-line015.mp3",
+   "sentence_id": "fr-c2-day03-s15",
+   "fr": "Une critique n'a de valeur que si elle propose une alternative.",
+   "ar": "النقد ليه قيمة بس لو قدم بديل",
+   "bytes": 27264
   }
  ]
 }

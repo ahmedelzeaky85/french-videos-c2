@@ -1,7 +1,7 @@
 {
  "level": "c2",
  "day": 1,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Écrire, c'est choisir, et choisir, c'est renoncer.",
    "ar": "الكتابة اختيار، والاختيار تنازل",
    "bytes": 34368
+  },
+  {
+   "line": 11,
+   "file": "day01-line011.mp3",
+   "sentence_id": "fr-c2-day01-s11",
+   "fr": "Chaque nuance de sens appelle un choix de mot précis.",
+   "ar": "كل فرق دقيق في المعنى بيتطلب اختيار كلمة دقيقة",
+   "bytes": 30144
+  },
+  {
+   "line": 12,
+   "file": "day01-line012.mp3",
+   "sentence_id": "fr-c2-day01-s12",
+   "fr": "Elle manie la langue avec une rigueur presque chirurgicale.",
+   "ar": "بتتعامل مع اللغة بصرامة قريبة من الجراحة",
+   "bytes": 31872
+  },
+  {
+   "line": 13,
+   "file": "day01-line013.mp3",
+   "sentence_id": "fr-c2-day01-s13",
+   "fr": "Un adverbe mal placé suffit à brouiller le propos.",
+   "ar": "ظرف في مكان غلط كفاية يلخبط الكلام",
+   "bytes": 30144
+  },
+  {
+   "line": 14,
+   "file": "day01-line014.mp3",
+   "sentence_id": "fr-c2-day01-s14",
+   "fr": "La concision est la politesse de l'esprit.",
+   "ar": "الإيجاز هو أدب العقل",
+   "bytes": 24768
+  },
+  {
+   "line": 15,
+   "file": "day01-line015.mp3",
+   "sentence_id": "fr-c2-day01-s15",
+   "fr": "Il hésite entre deux synonymes que tout sépare en réalité.",
+   "ar": "متردد بين كلمتين مترادفتين وفي الحقيقة بينهم فرق كبير",
+   "bytes": 30528
   }
  ]
 }

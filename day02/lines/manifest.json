@@ -1,7 +1,7 @@
 {
  "level": "c2",
  "day": 2,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Tout cela me paraît cousu de fil blanc.",
    "ar": "كل ده شكله واضح ومكشوف",
    "bytes": 19968
+  },
+  {
+   "line": 11,
+   "file": "day02-line011.mp3",
+   "sentence_id": "fr-c2-day02-s11",
+   "fr": "Il a pris la mouche pour une simple remarque.",
+   "ar": "اتعصب على ملاحظة بسيطة",
+   "bytes": 23232
+  },
+  {
+   "line": 12,
+   "file": "day02-line012.mp3",
+   "sentence_id": "fr-c2-day02-s12",
+   "fr": "Nous voilà au pied du mur, il faut trancher.",
+   "ar": "وصلنا لنقطة الحسم لازم نقرر",
+   "bytes": 24192
+  },
+  {
+   "line": 13,
+   "file": "day02-line013.mp3",
+   "sentence_id": "fr-c2-day02-s13",
+   "fr": "Elle a fait contre mauvaise fortune bon coeur.",
+   "ar": "استقبلت الحظ السيئ بصدر رحب",
+   "bytes": 21312
+  },
+  {
+   "line": 14,
+   "file": "day02-line014.mp3",
+   "sentence_id": "fr-c2-day02-s14",
+   "fr": "Cette affaire sent le roussi depuis le début.",
+   "ar": "الموضوع ده ريحته مش كويسة من الأول",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day02-line015.mp3",
+   "sentence_id": "fr-c2-day02-s15",
+   "fr": "Il ne faut pas vendre la peau de l'ours avant de l'avoir tué.",
+   "ar": "ما تبيعش جلد الدب قبل ما تصطاده",
+   "bytes": 24384
   }
  ]
 }
