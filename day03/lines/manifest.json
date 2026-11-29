@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 3,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "fr-c2-day03-s01",
+   "fr": "Cette analyse pèche par excès de généralisation.",
+   "ar": "التحليل ده بيغلط بسبب التعميم الزايد",
+   "bytes": 28992
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "fr-c2-day03-s02",
+   "fr": "L'argumentation, aussi brillante soit-elle, reste incomplète.",
+   "ar": "الحجة مهما كانت لامعة تفضل ناقصة",
+   "bytes": 35904
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "fr-c2-day03-s03",
+   "fr": "On est en droit de s'interroger sur la méthodologie employée.",
+   "ar": "من حقنا نتساءل عن المنهجية المستخدمة",
+   "bytes": 28224
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "fr-c2-day03-s04",
+   "fr": "Le raisonnement tourne en rond.",
+   "ar": "الاستدلال بيدور في دايرة",
+   "bytes": 19584
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "fr-c2-day03-s05",
+   "fr": "Les conclusions s'écartent sensiblement des prémisses.",
+   "ar": "النتايج بتبعد كتير عن المقدمات",
+   "bytes": 28032
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "fr-c2-day03-s06",
+   "fr": "L'auteur élude la question centrale.",
+   "ar": "المؤلف بيتجنب السؤال المحوري",
+   "bytes": 23424
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "fr-c2-day03-s07",
+   "fr": "Cette hypothèse, séduisante, n'est pourtant pas vérifiable.",
+   "ar": "الفرضية دي جذابة لكن مش ممكن نتحقق منها",
+   "bytes": 36672
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "fr-c2-day03-s08",
+   "fr": "Il faudrait nuancer, voire infirmer, cette thèse.",
+   "ar": "لازم ندقق بل وننقض النظرية دي",
+   "bytes": 30912
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "fr-c2-day03-s09",
+   "fr": "Une lecture attentive révèle bien des incohérences.",
+   "ar": "القراءة المتأنية بتكشف تناقضات كتير",
+   "bytes": 28608
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "fr-c2-day03-s10",
+   "fr": "La démonstration manque de rigueur.",
+   "ar": "البرهان ناقصه دقة",
+   "bytes": 21312
+  }
+ ]
+}
