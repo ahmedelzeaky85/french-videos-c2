@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 21,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "fr-c2-day21-s01",
+   "fr": "L'amitié véritable résiste à l'épreuve du temps.",
+   "ar": "الصداقة الحقيقية بتصمد قدام الزمن",
+   "bytes": 26688
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "fr-c2-day21-s02",
+   "fr": "Il a su gagner sa confiance peu à peu.",
+   "ar": "عرف يكسب ثقتها شوية شوية",
+   "bytes": 22464
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "fr-c2-day21-s03",
+   "fr": "Leurs liens se sont distendus au fil des ans.",
+   "ar": "علاقتهم ضعفت مع السنين",
+   "bytes": 23232
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "fr-c2-day21-s04",
+   "fr": "Elle a mis un point d'honneur à tenir parole.",
+   "ar": "اعتبرت من شرفها إنها تحفظ وعدها",
+   "bytes": 25728
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "fr-c2-day21-s05",
+   "fr": "Un malentendu a suffi à les brouiller.",
+   "ar": "سوء تفاهم واحد كفى يخانق بينهم",
+   "bytes": 24384
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "fr-c2-day21-s06",
+   "fr": "Ils se sont réconciliés après de longues années.",
+   "ar": "اتصالحوا بعد سنين طويلة",
+   "bytes": 26112
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "fr-c2-day21-s07",
+   "fr": "La jalousie ronge les plus belles amitiés.",
+   "ar": "الغيرة بتنهش أجمل الصداقات",
+   "bytes": 25728
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "fr-c2-day21-s08",
+   "fr": "Je lui dois une fière chandelle.",
+   "ar": "أنا مدين له بجميل كبير",
+   "bytes": 18432
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "fr-c2-day21-s09",
+   "fr": "Il faut savoir pardonner pour avancer.",
+   "ar": "لازم نعرف نسامح علشان نتقدم",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "fr-c2-day21-s10",
+   "fr": "Les absents ont toujours tort, dit-on.",
+   "ar": "بيقولوا الغايب دايماً على غلط",
+   "bytes": 22848
+  },
+  {
+   "line": 11,
+   "file": "day21-line011.mp3",
+   "sentence_id": "fr-c2-day21-s11",
+   "fr": "La confiance se gagne goutte à goutte et se perd à flots.",
+   "ar": "الثقة بتتكسب نقطة نقطة وبتضيع بسيل",
+   "bytes": 34368
+  },
+  {
+   "line": 12,
+   "file": "day21-line012.mp3",
+   "sentence_id": "fr-c2-day21-s12",
+   "fr": "Leur amitié a résisté à l'épreuve des années.",
+   "ar": "صداقتهم صمدت قدام اختبار السنين",
+   "bytes": 25728
+  },
+  {
+   "line": 13,
+   "file": "day21-line013.mp3",
+   "sentence_id": "fr-c2-day21-s13",
+   "fr": "Il garde rancune à ceux qui l'ont déçu.",
+   "ar": "بيحمل ضغينة للي خذلوه",
+   "bytes": 22848
+  },
+  {
+   "line": 14,
+   "file": "day21-line014.mp3",
+   "sentence_id": "fr-c2-day21-s14",
+   "fr": "Une réconciliation exige des deux côtés un pas vers l'autre.",
+   "ar": "المصالحة بتتطلب خطوة من الطرفين",
+   "bytes": 30528
+  },
+  {
+   "line": 15,
+   "file": "day21-line015.mp3",
+   "sentence_id": "fr-c2-day21-s15",
+   "fr": "Parfois, un simple regard en dit plus qu'un long discours.",
+   "ar": "أحيانا نظرة بسيطة بتقول أكتر من خطبة طويلة",
+   "bytes": 33408
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 19,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "fr-c2-day19-s01",
+   "fr": "Cette toile se distingue par la vivacité de ses couleurs.",
+   "ar": "اللوحة دي بتتميز بحيوية ألوانها",
+   "bytes": 31104
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "fr-c2-day19-s02",
+   "fr": "Le réalisateur joue avec les codes du genre.",
+   "ar": "المخرج بيلعب بقواعد النوع",
+   "bytes": 25152
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "fr-c2-day19-s03",
+   "fr": "La mise en scène est d'une rigueur implacable.",
+   "ar": "الإخراج صارم بلا هوادة",
+   "bytes": 26304
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "fr-c2-day19-s04",
+   "fr": "L'œuvre déroute autant qu'elle fascine.",
+   "ar": "العمل بيحير قد ما بيبهر",
+   "bytes": 26112
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "fr-c2-day19-s05",
+   "fr": "Le propos peine à convaincre.",
+   "ar": "الفكرة بتتعثر في الإقناع",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "fr-c2-day19-s06",
+   "fr": "Une partition d'une grande finesse.",
+   "ar": "مقطوعة موسيقية دقيقة جداً",
+   "bytes": 24192
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "fr-c2-day19-s07",
+   "fr": "Les critiques ont crié au génie.",
+   "ar": "النقاد وصفوه بالعبقري",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "fr-c2-day19-s08",
+   "fr": "Ce spectacle ne laisse personne indifférent.",
+   "ar": "العرض ده مش بيسيب حد غير مهتم",
+   "bytes": 26304
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "fr-c2-day19-s09",
+   "fr": "La sculpture épouse les formes du paysage.",
+   "ar": "النحت بيتماشى مع أشكال المنظر",
+   "bytes": 28224
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "fr-c2-day19-s10",
+   "fr": "Il y a dans cette œuvre une beauté qui défie les mots.",
+   "ar": "في العمل ده جمال يعجز عنه الكلام",
+   "bytes": 30528
+  },
+  {
+   "line": 11,
+   "file": "day19-line011.mp3",
+   "sentence_id": "fr-c2-day19-s11",
+   "fr": "Cette rétrospective retrace quarante ans de création.",
+   "ar": "المعرض ده بيرجع أربعين سنة من الإبداع",
+   "bytes": 26112
+  },
+  {
+   "line": 12,
+   "file": "day19-line012.mp3",
+   "sentence_id": "fr-c2-day19-s12",
+   "fr": "La toile se dérobe à toute interprétation univoque.",
+   "ar": "اللوحة بترفض أي تفسير واحد",
+   "bytes": 28224
+  },
+  {
+   "line": 13,
+   "file": "day19-line013.mp3",
+   "sentence_id": "fr-c2-day19-s13",
+   "fr": "Le critique salue une oeuvre audacieuse et profondément originale.",
+   "ar": "الناقد بيحيي عمل جريء وأصلي جدا",
+   "bytes": 35904
+  },
+  {
+   "line": 14,
+   "file": "day19-line014.mp3",
+   "sentence_id": "fr-c2-day19-s14",
+   "fr": "Le geste du peintre est visible dans chaque touche.",
+   "ar": "حركة الرسام باينة في كل لمسة",
+   "bytes": 29568
+  },
+  {
+   "line": 15,
+   "file": "day19-line015.mp3",
+   "sentence_id": "fr-c2-day19-s15",
+   "fr": "L'art ne reproduit pas le visible, il rend visible.",
+   "ar": "الفن مش بيكرر المرئي بل بيخليه مرئي",
+   "bytes": 33024
+  }
+ ]
+}
