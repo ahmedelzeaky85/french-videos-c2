@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "fr-c2-day05-s01",
+   "fr": "C'est le comble de l'ironie.",
+   "ar": "ده قمة السخرية",
+   "bytes": 17472
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "fr-c2-day05-s02",
+   "fr": "Il a un humour pince-sans-rire.",
+   "ar": "عنده فكاهة جدية الوش",
+   "bytes": 19008
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "fr-c2-day05-s03",
+   "fr": "Quelle délicate attention, vraiment !",
+   "ar": "يا لها من لفتة رقيقة فعلاً!",
+   "bytes": 22272
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "fr-c2-day05-s04",
+   "fr": "Elle tourne tout en dérision.",
+   "ar": "بتحول كل حاجة لسخرية",
+   "bytes": 16512
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "fr-c2-day05-s05",
+   "fr": "Sa plaisanterie est tombée à plat.",
+   "ar": "نكتته ما نجحتش",
+   "bytes": 20544
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "fr-c2-day05-s06",
+   "fr": "Il se moque éperdument de l'avis des autres.",
+   "ar": "مش مهتم خالص برأي الناس",
+   "bytes": 25728
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "fr-c2-day05-s07",
+   "fr": "Pour être franc, c'est un chef-d'œuvre... d'incompétence.",
+   "ar": "بصراحة ده تحفة... في عدم الكفاءة",
+   "bytes": 29184
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "fr-c2-day05-s08",
+   "fr": "L'autodérision est une preuve d'intelligence.",
+   "ar": "السخرية من النفس دليل ذكاء",
+   "bytes": 22464
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "fr-c2-day05-s09",
+   "fr": "Il a eu l'humour de ne pas s'en offusquer.",
+   "ar": "كانت عنده روح فكاهة إنه ما اتضايقش",
+   "bytes": 20928
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "fr-c2-day05-s10",
+   "fr": "Rire de soi, c'est déjà se libérer.",
+   "ar": "إنك تضحك على نفسك هو تحرر",
+   "bytes": 26112
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "fr-c2-day04-s01",
+   "fr": "Nous prenons acte de votre position.",
+   "ar": "بنسجل موقفكم",
+   "bytes": 19584
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "fr-c2-day04-s02",
+   "fr": "Il serait souhaitable que les parties reprennent le dialogue.",
+   "ar": "من المستحسن إن الأطراف تستأنف الحوار",
+   "bytes": 28032
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "fr-c2-day04-s03",
+   "fr": "Cette démarche s'inscrit dans une logique de désescalade.",
+   "ar": "الخطوة دي بتندرج في منطق التهدئة",
+   "bytes": 32832
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "fr-c2-day04-s04",
+   "fr": "Les pourparlers se poursuivent dans un climat constructif.",
+   "ar": "المحادثات مستمرة في أجواء بناءة",
+   "bytes": 32064
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "fr-c2-day04-s05",
+   "fr": "Nous déplorons vivement cet incident.",
+   "ar": "بنأسف بشدة للحادث ده",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "fr-c2-day04-s06",
+   "fr": "La communauté internationale ne saurait rester inerte.",
+   "ar": "المجتمع الدولي مايقدرش يفضل ساكت",
+   "bytes": 27072
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "fr-c2-day04-s07",
+   "fr": "Il appartient aux États de faire preuve de retenue.",
+   "ar": "على الدول إنها تتحلى بضبط النفس",
+   "bytes": 24768
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "fr-c2-day04-s08",
+   "fr": "Cet accord, fruit d'âpres négociations, demeure fragile.",
+   "ar": "الاتفاق ده ثمرة مفاوضات شاقة وفضل هش",
+   "bytes": 39552
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "fr-c2-day04-s09",
+   "fr": "Chacun doit y mettre du sien.",
+   "ar": "كل واحد لازم يقدم تنازل",
+   "bytes": 15552
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "fr-c2-day04-s10",
+   "fr": "Le dialogue reste la seule issue possible.",
+   "ar": "الحوار هو المخرج الوحيد",
+   "bytes": 22272
+  }
+ ]
+}
