@@ -1,0 +1,128 @@
+{
+ "level": "c2",
+ "day": 22,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "fr-c2-day22-s01",
+   "fr": "L'étalement urbain grignote les terres agricoles.",
+   "ar": "التوسع العمراني بيقضم الأراضي الزراعية",
+   "bytes": 23808
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "fr-c2-day22-s02",
+   "fr": "Le centre-ville connaît une véritable renaissance.",
+   "ar": "وسط البلد بيشهد نهضة حقيقية",
+   "bytes": 28992
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "fr-c2-day22-s03",
+   "fr": "Les loyers flambent dans les grandes métropoles.",
+   "ar": "الإيجارات بتولع في المدن الكبرى",
+   "bytes": 25728
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "fr-c2-day22-s04",
+   "fr": "La mixité sociale reste un défi majeur.",
+   "ar": "التنوع الاجتماعي لسه تحدي كبير",
+   "bytes": 25728
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "fr-c2-day22-s05",
+   "fr": "Les transports en commun désengorgent les villes.",
+   "ar": "المواصلات العامة بتخفف الزحام",
+   "bytes": 23808
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "fr-c2-day22-s06",
+   "fr": "Cet ancien quartier ouvrier a été réhabilité.",
+   "ar": "الحي العمالي القديم اتأهل",
+   "bytes": 27264
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "fr-c2-day22-s07",
+   "fr": "L'espace public appartient à tous.",
+   "ar": "الفضاء العام ملك للجميع",
+   "bytes": 21888
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "fr-c2-day22-s08",
+   "fr": "La ville de demain sera durable ou ne sera pas.",
+   "ar": "مدينة بكره هتكون مستدامة أو مش هتكون",
+   "bytes": 27264
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "fr-c2-day22-s09",
+   "fr": "Le patrimoine architectural est menacé par la spéculation.",
+   "ar": "التراث المعماري مهدد بالمضاربة",
+   "bytes": 30144
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "fr-c2-day22-s10",
+   "fr": "Les citadins aspirent à plus de verdure.",
+   "ar": "سكان المدن بيتطلعوا لمساحات خضراء",
+   "bytes": 23808
+  },
+  {
+   "line": 11,
+   "file": "day22-line011.mp3",
+   "sentence_id": "fr-c2-day22-s11",
+   "fr": "La ville s'étend plus vite que ses réseaux de transport.",
+   "ar": "المدينة بتتوسع أسرع من شبكات المواصلات",
+   "bytes": 25728
+  },
+  {
+   "line": 12,
+   "file": "day22-line012.mp3",
+   "sentence_id": "fr-c2-day22-s12",
+   "fr": "Le logement abordable devient un enjeu majeur de société.",
+   "ar": "السكن بسعر معقول بقى قضية مجتمع كبيرة",
+   "bytes": 35328
+  },
+  {
+   "line": 13,
+   "file": "day22-line013.mp3",
+   "sentence_id": "fr-c2-day22-s13",
+   "fr": "Les espaces verts sont les poumons de la cité.",
+   "ar": "المساحات الخضرا هي رئة المدينة",
+   "bytes": 23808
+  },
+  {
+   "line": 14,
+   "file": "day22-line014.mp3",
+   "sentence_id": "fr-c2-day22-s14",
+   "fr": "La gentrification chasse les habitants modestes des centres-villes.",
+   "ar": "التحول الراقي بيطرد الناس البسيطة من وسط المدن",
+   "bytes": 34944
+  },
+  {
+   "line": 15,
+   "file": "day22-line015.mp3",
+   "sentence_id": "fr-c2-day22-s15",
+   "fr": "L'urbanisme façonne la manière dont nous vivons ensemble.",
+   "ar": "التخطيط العمراني بيشكل طريقة عيشنا مع بعض",
+   "bytes": 31872
+  }
+ ]
+}
