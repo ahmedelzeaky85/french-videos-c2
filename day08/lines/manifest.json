@@ -1,7 +1,7 @@
 {
  "level": "c2",
  "day": 8,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "On n'apprend pas à un vieux singe à faire la grimace.",
    "ar": "ماتعلمش القرد الخبير الشقاوة",
    "bytes": 24768
+  },
+  {
+   "line": 11,
+   "file": "day08-line011.mp3",
+   "sentence_id": "fr-c2-day08-s11",
+   "fr": "Qui veut voyager loin ménage sa monture.",
+   "ar": "اللي عايز يسافر بعيد بيحافظ على مركوبه",
+   "bytes": 29568
+  },
+  {
+   "line": 12,
+   "file": "day08-line012.mp3",
+   "sentence_id": "fr-c2-day08-s12",
+   "fr": "La parole est d'argent, mais le silence est d'or.",
+   "ar": "الكلام من فضة والسكوت من دهب",
+   "bytes": 30528
+  },
+  {
+   "line": 13,
+   "file": "day08-line013.mp3",
+   "sentence_id": "fr-c2-day08-s13",
+   "fr": "On n'apprend pas aux vieux singes à faire des grimaces.",
+   "ar": "مش بنعلم الخبير حاجة",
+   "bytes": 21504
+  },
+  {
+   "line": 14,
+   "file": "day08-line014.mp3",
+   "sentence_id": "fr-c2-day08-s14",
+   "fr": "Petit à petit, l'oiseau fait son nid.",
+   "ar": "شوية شوية العصفور بيبني عشه",
+   "bytes": 22848
+  },
+  {
+   "line": 15,
+   "file": "day08-line015.mp3",
+   "sentence_id": "fr-c2-day08-s15",
+   "fr": "À coeur vaillant, rien d'impossible.",
+   "ar": "للقلب الشجاع مفيش مستحيل",
+   "bytes": 21312
   }
  ]
 }

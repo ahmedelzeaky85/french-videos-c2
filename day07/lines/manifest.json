@@ -1,7 +1,7 @@
 {
  "level": "c2",
  "day": 7,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "En somme, tout reste à construire.",
    "ar": "باختصار كل حاجة لسه محتاجة بناء",
    "bytes": 21312
+  },
+  {
+   "line": 11,
+   "file": "day07-line011.mp3",
+   "sentence_id": "fr-c2-day07-s11",
+   "fr": "La présente étude s'attache à analyser les mécanismes de la persuasion.",
+   "ar": "الدراسة دي بتحلل آليات الإقناع",
+   "bytes": 37824
+  },
+  {
+   "line": 12,
+   "file": "day07-line012.mp3",
+   "sentence_id": "fr-c2-day07-s12",
+   "fr": "Les résultats corroborent l'hypothèse de départ.",
+   "ar": "النتايج بتدعم الفرضية الأولى",
+   "bytes": 24768
+  },
+  {
+   "line": 13,
+   "file": "day07-line013.mp3",
+   "sentence_id": "fr-c2-day07-s13",
+   "fr": "Plusieurs limites méthodologiques doivent être signalées.",
+   "ar": "فيه عدة حدود منهجية لازم نذكرها",
+   "bytes": 27072
+  },
+  {
+   "line": 14,
+   "file": "day07-line014.mp3",
+   "sentence_id": "fr-c2-day07-s14",
+   "fr": "Cette approche s'inscrit dans le prolongement des travaux antérieurs.",
+   "ar": "المنهج ده امتداد للأبحاث السابقة",
+   "bytes": 27072
+  },
+  {
+   "line": 15,
+   "file": "day07-line015.mp3",
+   "sentence_id": "fr-c2-day07-s15",
+   "fr": "Il reste à vérifier la portée de ces conclusions.",
+   "ar": "لسه لازم نتأكد من مدى هذه الاستنتاجات",
+   "bytes": 22848
   }
  ]
 }

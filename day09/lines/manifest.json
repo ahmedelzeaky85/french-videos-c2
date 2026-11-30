@@ -1,7 +1,7 @@
 {
  "level": "c2",
  "day": 9,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Le silence éternel de ces espaces infinis m'effraie.",
    "ar": "سكون الفضاءات اللانهائية دي بيخوفني",
    "bytes": 30528
+  },
+  {
+   "line": 11,
+   "file": "day09-line011.mp3",
+   "sentence_id": "fr-c2-day09-s11",
+   "fr": "Le romancier campe ses personnages avec un art consommé.",
+   "ar": "الروائي بيرسم شخصياته بمهارة فايقة",
+   "bytes": 27648
+  },
+  {
+   "line": 12,
+   "file": "day09-line012.mp3",
+   "sentence_id": "fr-c2-day09-s12",
+   "fr": "Les alexandrins se déploient avec une majesté toute classique.",
+   "ar": "الأبيات بتنساب بجلال كلاسيكي",
+   "bytes": 32448
+  },
+  {
+   "line": 13,
+   "file": "day09-line013.mp3",
+   "sentence_id": "fr-c2-day09-s13",
+   "fr": "La tragédie met en scène le conflit entre le devoir et la passion.",
+   "ar": "التراجيديا بتعرض الصراع بين الواجب والعاطفة",
+   "bytes": 33024
+  },
+  {
+   "line": 14,
+   "file": "day09-line014.mp3",
+   "sentence_id": "fr-c2-day09-s14",
+   "fr": "Cette oeuvre a traversé les siècles sans prendre une ride.",
+   "ar": "العمل ده عدى القرون من غير ما يهرم",
+   "bytes": 25344
+  },
+  {
+   "line": 15,
+   "file": "day09-line015.mp3",
+   "sentence_id": "fr-c2-day09-s15",
+   "fr": "Le style, chez lui, se confond avec la pensée.",
+   "ar": "الأسلوب عنده بيتحد مع الفكر",
+   "bytes": 24192
   }
  ]
 }
