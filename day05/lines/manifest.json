@@ -1,7 +1,7 @@
 {
  "level": "c2",
  "day": 5,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Rire de soi, c'est déjà se libérer.",
    "ar": "إنك تضحك على نفسك هو تحرر",
    "bytes": 26112
+  },
+  {
+   "line": 11,
+   "file": "day05-line011.mp3",
+   "sentence_id": "fr-c2-day05-s11",
+   "fr": "Il a ri sous cape en voyant leur embarras.",
+   "ar": "ضحك في سره لما شاف إحراجهم",
+   "bytes": 19008
+  },
+  {
+   "line": 12,
+   "file": "day05-line012.mp3",
+   "sentence_id": "fr-c2-day05-s12",
+   "fr": "Son ironie mordante n'épargne personne.",
+   "ar": "سخريته اللاذعة ما بتسيب حد",
+   "bytes": 25344
+  },
+  {
+   "line": 13,
+   "file": "day05-line013.mp3",
+   "sentence_id": "fr-c2-day05-s13",
+   "fr": "C'est tellement absurde que cela en devient comique.",
+   "ar": "ده سخيف لدرجة إنه بقى مضحك",
+   "bytes": 28224
+  },
+  {
+   "line": 14,
+   "file": "day05-line014.mp3",
+   "sentence_id": "fr-c2-day05-s14",
+   "fr": "Elle a le sens de la formule qui fait mouche.",
+   "ar": "عندها موهبة الجملة اللي بتصيب",
+   "bytes": 21504
+  },
+  {
+   "line": 15,
+   "file": "day05-line015.mp3",
+   "sentence_id": "fr-c2-day05-s15",
+   "fr": "L'humour est la politesse du désespoir.",
+   "ar": "الفكاهة هي أدب اليأس",
+   "bytes": 24384
   }
  ]
 }

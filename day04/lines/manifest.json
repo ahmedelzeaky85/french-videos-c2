@@ -1,7 +1,7 @@
 {
  "level": "c2",
  "day": 4,
- "count": 10,
+ "count": 15,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
@@ -83,6 +83,46 @@
    "fr": "Le dialogue reste la seule issue possible.",
    "ar": "الحوار هو المخرج الوحيد",
    "bytes": 22272
+  },
+  {
+   "line": 11,
+   "file": "day04-line011.mp3",
+   "sentence_id": "fr-c2-day04-s11",
+   "fr": "Nous prenons acte de votre position sans y souscrire.",
+   "ar": "بناخد علم بموقفكم من غير ما نوافق عليه",
+   "bytes": 30144
+  },
+  {
+   "line": 12,
+   "file": "day04-line012.mp3",
+   "sentence_id": "fr-c2-day04-s12",
+   "fr": "La délégation a exprimé de sérieuses réserves quant au calendrier.",
+   "ar": "الوفد عبر عن تحفظات جدية بخصوص الجدول الزمني",
+   "bytes": 32064
+  },
+  {
+   "line": 13,
+   "file": "day04-line013.mp3",
+   "sentence_id": "fr-c2-day04-s13",
+   "fr": "Il serait malvenu de précipiter les choses.",
+   "ar": "هيبقى مش مناسب نستعجل الأمور",
+   "bytes": 20352
+  },
+  {
+   "line": 14,
+   "file": "day04-line014.mp3",
+   "sentence_id": "fr-c2-day04-s14",
+   "fr": "Les discussions se sont déroulées dans un climat constructif.",
+   "ar": "المناقشات اتمت في جو بناء",
+   "bytes": 29952
+  },
+  {
+   "line": 15,
+   "file": "day04-line015.mp3",
+   "sentence_id": "fr-c2-day04-s15",
+   "fr": "Nous restons ouverts à toute proposition raisonnable.",
+   "ar": "إحنا لسه منفتحين على أي مقترح معقول",
+   "bytes": 28032
   }
  ]
 }
